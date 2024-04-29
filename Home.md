@@ -1,1 +1,1 @@
-Welcome to the circleci-with-prince wiki!
+[[Create a new image]]
